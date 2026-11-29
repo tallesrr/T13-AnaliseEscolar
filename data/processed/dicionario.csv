@@ -1,0 +1,424 @@
+variavel;descricao;valores;Tipo
+NO_MUNICIPIO;Nome do Município;['Abaiara', 'Viçosa do Ceará'];Nominal
+CO_MUNICIPIO;Código do Município;[2300101, 2314102];Nominal
+NO_REGIAO_GEOG_INTERM;Nome da Região Geográfica Intermediária;['Juazeiro do Norte', 'Crateús'];Nominal
+CO_REGIAO_GEOG_INTERM;Código da Região Geográfica Intermediária;[2304, 2305];Nominal
+NO_REGIAO_GEOG_IMED;Nome da Região Geográfica Imediata;['Brejo Santo', 'São Benedito - Ipu - Guaraciaba do Norte - Tianguá'];Nominal
+CO_REGIAO_GEOG_IMED;Código da Região Geográfica Imediata;[230012, 230016];Nominal
+NO_MESORREGIAO;Nome da Mesorregião;['Sul Cearense', 'Metropolitana de Fortaleza'];Nominal
+CO_MESORREGIAO;Código da Mesorregião;[7, 3];Nominal
+NO_MICRORREGIAO;Nome da Microrregião;['Brejo Santo', 'Baixo Curu'];Nominal
+CO_MICRORREGIAO;Código da Microrregião;[33, 9];Nominal
+NO_DISTRITO;Divisão Intramunicipal - Nome do Distrito;['Abaiara', 'Quatiguaba'];Nominal
+CO_DISTRITO;Divisão Intramunicipal - Código do Distrito;[230010105, 231410225];Nominal
+NO_ENTIDADE;Nome da Escola;['CEL ADAUTO BEZERRA EM', 'MANOEL JOSE BORGES CEI'];Nominal
+CO_ENTIDADE;Código da Escola;[23168730, 23563982];Nominal
+TP_DEPENDENCIA;Dependência Administrativa;[3, 1];Nominal
+TP_CATEGORIA_ESCOLA_PRIVADA;Categoria da escola privada;[1.0, 3.0];Nominal
+TP_LOCALIZACAO;Localização;[2, 1];Nominal
+TP_LOCALIZACAO_DIFERENCIADA;Localização diferenciada da escola;[0.0, 8.0];Nominal
+DS_ENDERECO;Endereço;['SITIO OITIS', 'SITIO CACIMBAO'];Nominal
+NU_ENDERECO;Número;['182', '1128'];Nominal
+DS_COMPLEMENTO;Complemento;['SERRA DO MAOZINHA', 'LOTEAMENTO CONVIVER'];Nominal
+NO_BAIRRO;Bairro;['CENTRO', 'ZONA URBANO'];Nominal
+CO_CEP;CEP;[63240000, 62315000];Nominal
+NU_DDD;DDD;[85.0, 88.0];Contínua
+NU_TELEFONE;Telefone;[21013770.0, 999999022.0];Contínua
+TP_SITUACAO_FUNCIONAMENTO;Situação de funcionamento;[1, 3];Nominal
+CO_ORGAO_REGIONAL;Código do Órgão Regional de Ensino;['00020', '00021'];Nominal
+DT_ANO_LETIVO_INICIO;Início do ano letivo;['01AUG2023:00:00:00', '31JUL2023:00:00:00'];Temporal
+DT_ANO_LETIVO_TERMINO;Término (previsão) do ano letivo;['01DEC2024:00:00:00', '31OCT2024:00:00:00'];Temporal
+IN_VINCULO_SECRETARIA_EDUCACAO;Órgão ao qual a escola pública está vinculada - Secretaria de Educação/Ministério da Educação;[1.0, 0.0];Nominal
+IN_VINCULO_SEGURANCA_PUBLICA;Órgão ao qual a escola pública está vinculada - Secretaria de Segurança Pública/Forças Armadas/Militar;[0.0, 1.0];Nominal
+IN_VINCULO_SECRETARIA_SAUDE;Órgão ao qual a escola pública está vinculada - Secretaria de Saúde/Ministério da Saúde;[0.0, 1.0];Nominal
+IN_VINCULO_OUTRO_ORGAO;Órgão ao qual a escola pública está vinculada - Outro órgão da administração pública;[0.0, 1.0];Nominal
+IN_PODER_PUBLICO_PARCERIA;Parceria ou convênio com o poder público (parceria ou convênio firmado entre a Administração Pública e instituições privadas ou instituições públicas de ensino, autarquias e fundações da administração indireta e demais instituições de educação profissional técnica de nível médio dos serviços sociais autônomos que integram o sistema federal de ensino, para financiamento do atendimento educacional ou para a oferta do itinerário de formação técnica e profissional do ensino médio);[0.0, 1.0];Nominal
+TP_PODER_PUBLICO_PARCERIA;Poder público responsável pela parceria ou convênio entre a Administração Pública e outras instituições;[2.0, 3.0];Nominal
+IN_FORMA_CONT_TERMO_COLABORA;Forma de contratação entre a Administração Pública e outras instituições - Termo de colaboração (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_TERMO_FOMENTO;Forma de contratação entre a Administração Pública e outras instituições - Termo de fomento (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_ACORDO_COOP;Forma de contratação entre a Administração Pública e outras instituições - Acordo de cooperação (Lei nº 13.019/2014);[1.0, 0.0];Nominal
+IN_FORMA_CONT_PRESTACAO_SERV;Forma de contratação entre a Administração Pública e outras instituições - Contrato de prestação de serviço;[0.0, 1.0];Nominal
+IN_FORMA_CONT_COOP_TEC_FIN;Forma de contratação entre a Administração Pública e outras instituições - Termo de cooperação técnica e financeira;[0.0, 1.0];Nominal
+IN_FORMA_CONT_CONSORCIO_PUB;Forma de contratação entre a Administração Pública e outras instituições - Contrato de consórcio público/Convênio de cooperação;[0.0, 1.0];Nominal
+IN_FORMA_CONT_MU_TERMO_COLAB;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Termo de colaboração (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_MU_TERMO_FOMENTO;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Termo de fomento (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_MU_ACORDO_COOP;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Acordo de cooperação (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_MU_PREST_SERV;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Contrato de prestação de serviço;[0.0, 1.0];Nominal
+IN_FORMA_CONT_MU_COOP_TEC_FIN;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Termo de cooperação técnica e financeira;[1.0, 0.0];Nominal
+IN_FORMA_CONT_MU_CONSORCIO_PUB;"Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria municipal de educação - Contrato de consórcio público/Convênio de
+cooperação";[0.0, 1.0];Nominal
+IN_FORMA_CONT_ES_TERMO_COLAB;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria estadual de educação - Termo de colaboração (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_ES_TERMO_FOMENTO;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria estadual de educação - Termo de fomento (Lei nº 13.019/2014);[0.0, 1.0];Nominal
+IN_FORMA_CONT_ES_ACORDO_COOP;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria estadual de educação - Acordo de cooperação (Lei nº 13.019/2014);[1.0, 0.0];Nominal
+IN_FORMA_CONT_ES_PREST_SERV;Forma(s) de contratação da parceria ou convênio entre a escola e a Secretaria estadual de educação - Contrato de prestação de serviço;[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_EMP;Mantenedora da escola privada - Empresa ou grupo empresarial do setor privado ou pessoa física;[1.0, 0.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_ONG;Mantenedora da escola privada - Organização Não Governamental (ONG) - internacional ou nacional;[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_OSCIP;Mantenedora da escola privada - Organização da Sociedade Civil de Interesse Público (Oscip);[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIV_ONG_OSCIP;"Mantenedora da escola privada - Organização Não Governamental (ONG) - internacional ou nacional.
+Organização da Sociedade Civil de Interesse Público (Oscip)";[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_SIND;Mantenedora da escola privada - Sindicatos de trabalhadores ou patronais, associações e cooperativas;[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_SIST_S;Mantenedora da escola privada - Sistema S (Sesi, Senai, Sesc, outros);[0.0, 1.0];Nominal
+IN_MANT_ESCOLA_PRIVADA_S_FINS;Mantenedora da escola privada - Instituições sem fins lucrativos;[0.0, 1.0];Nominal
+NU_CNPJ_ESCOLA_PRIVADA;Número do CNPJ da escola privada;[103749000326.0, 99999999999999.0];Contínua
+NU_CNPJ_MANTENEDORA;Número do CNPJ da mantenedora principal da escola privada;[103749000164.0, 99999999999999.0];Contínua
+TP_REGULAMENTACAO;Regulamentação/Autorização no conselho ou órgão municipal, estadual ou federal de educação;[2.0, 0.0];Nominal
+TP_RESPONSAVEL_REGULAMENTACAO;Esfera administrativa do conselho ou órgão responsável pela Regulamentação/Autorização;[2.0, 5.0];Nominal
+CO_ESCOLA_SEDE_VINCULADA;Código da escola sede;[23053046.0, 23500000.0];Nominal
+CO_IES_OFERTANTE;Código da IES vinculada à escola;[1807.0, 298.0];Nominal
+IN_LOCAL_FUNC_PREDIO_ESCOLAR;Local de funcionamento da escola - Prédio Escolar;[1.0, 0.0];Nominal
+TP_OCUPACAO_PREDIO_ESCOLAR;Forma de ocupação do Prédio escolar;[1.0, 3.0];Nominal
+IN_LOCAL_FUNC_SOCIOEDUCATIVO;Local de funcionamento da escola - Unidade de Atendimento socioeducativo;[0.0, 1.0];Nominal
+IN_LOCAL_FUNC_UNID_PRISIONAL;Local de funcionamento da escola - Unidade Prisional;[0.0, 1.0];Nominal
+IN_LOCAL_FUNC_PRISIONAL_SOCIO;Local de funcionamento da escola - Unidade Prisional ou Unidade de atendimento socioeducativo;[0.0, 1.0];Nominal
+IN_LOCAL_FUNC_GALPAO;Local de funcionamento da escola - Galpão/Rancho/Paiol/Barracão;[0.0, 1.0];Nominal
+TP_OCUPACAO_GALPAO;Forma de ocupação do Galpão/Rancho/Paiol/Barracão;[1.0, 2.0];Nominal
+IN_LOCAL_FUNC_SALAS_OUTRA_ESC;Local de funcionamento da escola - Salas em outra escola;[0.0, 1.0];Nominal
+IN_LOCAL_FUNC_OUTROS;Local de funcionamento da escola - Outros;[0.0, 1.0];Nominal
+IN_PREDIO_COMPARTILHADO;Prédio compartilhado com outra escola;[1.0, 0.0];Nominal
+IN_AGUA_POTAVEL;Fornece água potável para o consumo humano;[1.0, 0.0];Nominal
+IN_AGUA_REDE_PUBLICA;Abastecimento de água - Rede pública;[1.0, 0.0];Nominal
+IN_AGUA_POCO_ARTESIANO;Abastecimento de água - Poço artesiano;[0.0, 1.0];Nominal
+IN_AGUA_CACIMBA;Abastecimento de água - Cacimba/Cisterna/Poço;[1.0, 0.0];Nominal
+IN_AGUA_FONTE_RIO;Abastecimento de água - Fonte/Rio/Igarapé/Riacho/Córrego;[0.0, 1.0];Nominal
+IN_AGUA_INEXISTENTE;Abastecimento de água - Não há abastecimento de água;[0.0, 1.0];Nominal
+IN_AGUA_CARRO_PIPA;Abastecimento de água - Carro-pipa;[0.0, 1.0];Nominal
+IN_ENERGIA_REDE_PUBLICA;Abastecimento de energia elétrica - Rede pública;[1.0, 0.0];Nominal
+IN_ENERGIA_GERADOR_FOSSIL;Abastecimento de energia elétrica - Gerador movido a combustível fóssil;[0.0, 1.0];Nominal
+IN_ENERGIA_RENOVAVEL;Abastecimento de energia elétrica - Fontes de energia renováveis ou alternativas (gerador a biocombustível e/ou biodigestores, eólica, solar, outras);[0.0, 1.0];Nominal
+IN_ESGOTO_REDE_PUBLICA;Esgoto sanitário - Rede pública;[0.0, 1.0];Nominal
+IN_ESGOTO_FOSSA_SEPTICA;Esgoto sanitário - Fossa Séptica;[0.0, 1.0];Nominal
+IN_ESGOTO_FOSSA_COMUM;Esgoto sanitário - Fossa rudimentar/comum;[1.0, 0.0];Nominal
+IN_ESGOTO_FOSSA;Esgoto sanitário - Fossa;[1.0, 0.0];Nominal
+IN_ESGOTO_INEXISTENTE;Esgoto sanitário - Não há esgotamento sanitário;[0.0, 1.0];Nominal
+IN_LIXO_SERVICO_COLETA;Destinação do lixo - Serviço de coleta;[1.0, 0.0];Nominal
+IN_LIXO_QUEIMA;Destinação do lixo - Queima;[0.0, 1.0];Nominal
+IN_LIXO_ENTERRA;Destinação do lixo - Enterra;[0.0, 1.0];Nominal
+IN_LIXO_DESTINO_FINAL_PUBLICO;Destinação do lixo - Leva a uma destinação final financiada pelo poder público;[0.0, 1.0];Nominal
+IN_LIXO_DESCARTA_OUTRA_AREA;Destinação do lixo - Descarta em outra área;[0.0, 1.0];Nominal
+IN_TRATAMENTO_LIXO_SEPARACAO;Tratamento do lixo/resíduos que a escola realiza - Separação do lixo/resíduos;[1.0, 9.0];Nominal
+IN_TRATAMENTO_LIXO_REUTILIZA;Tratamento do lixo/resíduos que a escola realiza - Reaproveitamento/reutilização;[0.0, 1.0];Nominal
+IN_TRATAMENTO_LIXO_RECICLAGEM;Tratamento do lixo/resíduos que a escola realiza - Reciclagem;[0.0, 9.0];Nominal
+IN_TRATAMENTO_LIXO_INEXISTENTE;Tratamento do lixo/resíduos que a escola realiza - Não faz tratamento;[0.0, 9.0];Nominal
+IN_ALMOXARIFADO;Dependências físicas existentes e utilizadas na escola - Almoxarifado;[0.0, 1.0];Nominal
+IN_AREA_VERDE;Dependências físicas existentes e utilizadas na escola - Área de vegetação ou gramado;[0.0, 1.0];Nominal
+IN_AREA_PLANTIO;Dependências físicas existentes e utilizadas na escola - Área de horta, plantio e/ou produção agricola;[0.0, 1.0];Nominal
+IN_AUDITORIO;Dependências físicas existentes e utilizadas na escola - Auditório;[0.0, 1.0];Nominal
+IN_BANHEIRO;Dependências físicas existentes e utilizadas na escola - Banheiro;[1.0, 0.0];Nominal
+IN_BANHEIRO_EI;Dependências físicas existentes e utilizadas na escola - Banheiro adequado à educação infantil;[0.0, 1.0];Nominal
+IN_BANHEIRO_PNE;Dependências físicas existentes e utilizadas na escola - Banheiro acessível, adequado ao uso de pessoas com deficiência ou mobilidade reduzida;[0.0, 1.0];Nominal
+IN_BANHEIRO_FUNCIONARIOS;Dependências físicas existentes e utilizadas na escola - Banheiro exclusivo para os funcionários;[0.0, 1.0];Nominal
+IN_BANHEIRO_CHUVEIRO;Dependências físicas existentes e utilizadas na escola - Banheiro ou vestiário com chuveiro;[0.0, 1.0];Nominal
+IN_BIBLIOTECA;Dependências físicas existentes e utilizadas na escola - Biblioteca;[0.0, 1.0];Nominal
+IN_BIBLIOTECA_SALA_LEITURA;Dependências físicas existentes e utilizadas na escola - Biblioteca e/ou Sala de leitura;[0.0, 1.0];Nominal
+IN_COZINHA;Dependências físicas existentes e utilizadas na escola - Cozinha;[1.0, 0.0];Nominal
+IN_DESPENSA;Dependências físicas existentes e utilizadas na escola - Despensa;[1.0, 0.0];Nominal
+IN_DORMITORIO_ALUNO;Dependências físicas existentes e utilizadas na escola - Dormitório de aluno(a);[0.0, 1.0];Nominal
+IN_DORMITORIO_PROFESSOR;Dependências físicas existentes e utilizadas na escola - Dormitório de professor(a);[0.0, 1.0];Nominal
+IN_LABORATORIO_CIENCIAS;Dependências físicas existentes e utilizadas na escola - Laboratório de ciências;[0.0, 1.0];Nominal
+IN_LABORATORIO_INFORMATICA;Dependências físicas existentes e utilizadas na escola - Laboratório de informática;[0.0, 1.0];Nominal
+IN_LABORATORIO_EDUC_PROF;Dependências físicas existentes e utilizadas na escola - Laboratório específico para a Educação Profissional;[0.0, 1.0];Nominal
+IN_PATIO_COBERTO;Dependências físicas existentes e utilizadas na escola - Pátio coberto;[1.0, 0.0];Nominal
+IN_PATIO_DESCOBERTO;Dependências físicas existentes e utilizadas na escola - Pátio descoberto;[0.0, 1.0];Nominal
+IN_PARQUE_INFANTIL;Dependências físicas existentes e utilizadas na escola - Parque infantil;[0.0, 1.0];Nominal
+IN_PISCINA;Dependências físicas existentes e utilizadas na escola - Piscina;[0.0, 1.0];Nominal
+IN_QUADRA_ESPORTES;Dependências físicas existentes e utilizadas na escola - Quadra de esportes coberta ou descoberta;[0.0, 1.0];Nominal
+IN_QUADRA_ESPORTES_COBERTA;Dependências físicas existentes e utilizadas na escola - Quadra de esportes coberta;[0.0, 1.0];Nominal
+IN_QUADRA_ESPORTES_DESCOBERTA;Dependências físicas existentes e utilizadas na escola - Quadra de esportes descoberta;[0.0, 1.0];Nominal
+IN_REFEITORIO;Dependências físicas existentes e utilizadas na escola - Refeitório;[0.0, 1.0];Nominal
+IN_SALA_ATELIE_ARTES;Dependências físicas existentes e utilizadas na escola - Sala/ateliê de artes;[0.0, 1.0];Nominal
+IN_SALA_MUSICA_CORAL;Dependências físicas existentes e utilizadas na escola -  Sala de música/coral;[0.0, 1.0];Nominal
+IN_SALA_ESTUDIO_DANCA;Dependências físicas existentes e utilizadas na escola - Sala/estúdio de dança;[0.0, 1.0];Nominal
+IN_SALA_MULTIUSO;Dependências físicas existentes e utilizadas na escola - Sala multiuso (música, dança e artes);[0.0, 1.0];Nominal
+IN_SALA_ESTUDIO_GRAVACAO;Dependências físicas existentes e utilizadas na escola - Estúdio de gravação e edição;[0.0, 1.0];Nominal
+IN_SALA_OFICINAS_EDUC_PROF;Dependências físicas existentes e utilizadas na escola - Salas de oficinas da Educação Profissional;[0.0, 1.0];Nominal
+IN_SALA_DIRETORIA;Dependências físicas existentes e utilizadas na escola - Sala de Diretoria;[1.0, 0.0];Nominal
+IN_SALA_LEITURA;Dependências físicas existentes e utilizadas na escola - Sala de leitura;[0.0, 1.0];Nominal
+IN_SALA_PROFESSOR;Dependências físicas existentes e utilizadas na escola - Sala de professores;[0.0, 1.0];Nominal
+IN_SALA_REPOUSO_ALUNO;Dependências físicas existentes e utilizadas na escola - Sala de repouso para aluno(a);[0.0, 1.0];Nominal
+IN_SECRETARIA;Dependências físicas existentes e utilizadas na escola - Sala de Secretaria;[0.0, 1.0];Nominal
+IN_SALA_ATENDIMENTO_ESPECIAL;Dependências físicas existentes e utilizadas na escola - Sala de Recursos Multifuncionais para Atendimento Educacional Especializado (AEE);[0.0, 1.0];Nominal
+IN_TERREIRAO;Dependências físicas existentes e utilizadas na escola - Terreirão (área para prática desportiva e recreação sem cobertura, sem piso e sem edificações);[0.0, 1.0];Nominal
+IN_VIVEIRO;Dependências físicas existentes e utilizadas na escola -  Viveiro/criação de animais;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_CORRIMAO;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Corrimão e guarda corpos;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_ELEVADOR;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Elevador;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_PISOS_TATEIS;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Pisos táteis;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_VAO_LIVRE;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Portas com vão livre de, no mínimo, 80 cm;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_RAMPAS;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Rampas;[1.0, 0.0];Nominal
+IN_ACESSIBILIDADE_SINAL_SONORO;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Sinalização sonora;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_SINAL_TATIL;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Sinalização tátil (piso/paredes);[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_SINAL_VISUAL;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Sinalização visual (piso/paredes);[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_INEXISTENTE;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Nenhum dos recursos de acessibilidade listados;[0.0, 1.0];Nominal
+IN_ACESSIBILIDADE_SINALIZACAO;Recursos de acessibilidade para pessoas com deficiência ou mobilidade reduzida nas vias de circulação interna na escola - Sinalização/alarme luminoso;[0.0, 1.0];Nominal
+QT_SALAS_UTILIZADAS_DENTRO;Número de salas de aula utilizadas na escola - Dentro do prédio;[0.0, 98.0];Discreta
+QT_SALAS_UTILIZADAS_FORA;Número de salas de aula utilizadas na escola - Fora do prédio;[0.0, 181.0];Discreta
+QT_SALAS_UTILIZADAS;Número de salas de aula utilizadas na escola (dentro e fora do prédio);[1.0, 184.0];Discreta
+QT_SALAS_UTILIZA_CLIMATIZADAS;Condições das salas de aula utilizadas na escola (dentro e fora do prédio escolar) - Número de salas de aula climatizadas;[0.0, 104.0];Discreta
+QT_SALAS_UTILIZADAS_ACESSIVEIS;Condições das salas de aula utilizadas na escola (dentro e fora do prédio escolar) - Número de salas de aula com acessibilidade para pessoas com deficiência ou mobilidade reduzida;[0.0, 90.0];Discreta
+IN_EQUIP_PARABOLICA;Equipamentos existentes na escola para uso técnico e administrativo - Antena parabólica;[0.0, 1.0];Nominal
+IN_COMPUTADOR;Equipamentos existentes na escola para uso técnico e administrativo - Computador;[1.0, 0.0];Nominal
+IN_EQUIP_COPIADORA;Equipamentos existentes na escola para uso técnico e administrativo - Copiadora;[0.0, 1.0];Nominal
+IN_EQUIP_IMPRESSORA;Equipamentos existentes na escola para uso técnico e administrativo - Impressora;[0.0, 1.0];Nominal
+IN_EQUIP_IMPRESSORA_MULT;Equipamentos existentes na escola para uso técnico e administrativo - Impressora Multifuncional;[1.0, 0.0];Nominal
+IN_EQUIP_SCANNER;Equipamentos existentes na escola para uso técnico e administrativo - Scanner;[0.0, 1.0];Nominal
+IN_EQUIP_NENHUM;Nenhum dos equipamentos listados para uso técnico e administrativo - Antena parabólica, Computador, Copiadora, Impressora, Impressora Multifuncional ou Scanner;[0.0, 1.0];Nominal
+IN_EQUIP_DVD;Equipamentos existentes na escola para o processo ensino e aprendizagem - DVD/Blu-ray;[0.0, 1.0];Nominal
+QT_EQUIP_DVD;Quantidade de Aparelhos de DVD/Blu-ray;[0.0, 88888.0];Discreta
+IN_EQUIP_SOM;Equipamentos existentes na escola para o processo ensino e aprendizagem - Aparelho de som;[1.0, 0.0];Nominal
+QT_EQUIP_SOM;Quantidade de Aparelhos de som;[0.0, 88888.0];Discreta
+IN_EQUIP_TV;Equipamentos existentes na escola para o processo ensino e aprendizagem - Aparelho de televisão;[1.0, 0.0];Nominal
+QT_EQUIP_TV;Quantidade de Aparelhos de televisão;[0.0, 88888.0];Discreta
+IN_EQUIP_LOUSA_DIGITAL;Equipamentos existentes na escola para o processo ensino e aprendizagem - Lousa digital;[0.0, 1.0];Nominal
+QT_EQUIP_LOUSA_DIGITAL;Quantidade de Lousas digitais;[0.0, 88888.0];Discreta
+IN_EQUIP_MULTIMIDIA;Equipamentos existentes na escola para o processo ensino e aprendizagem - Projetor Multimídia (Datashow);[1.0, 0.0];Nominal
+QT_EQUIP_MULTIMIDIA;Quantidade de Projetores Multimídia (Datashow);[0.0, 88888.0];Discreta
+IN_DESKTOP_ALUNO;Computadores em uso pelos alunos - Computador de mesa (desktop);[1.0, 0.0];Nominal
+QT_DESKTOP_ALUNO;Quantidade de computadores em uso pelos alunos - Computador de mesa (desktop);[0.0, 88888.0];Discreta
+IN_COMP_PORTATIL_ALUNO;Computadores em uso pelos alunos - Computador portátil;[0.0, 1.0];Nominal
+QT_COMP_PORTATIL_ALUNO;Quantidade de computadores em uso pelos alunos - Computador portátil;[0.0, 88888.0];Discreta
+IN_TABLET_ALUNO;Computadores em uso pelos alunos - Tablet;[0.0, 1.0];Nominal
+QT_TABLET_ALUNO;Quantidade de computadores em uso pelos alunos - Tablet;[0.0, 750.0];Discreta
+IN_INTERNET;Acesso à Internet;[1.0, 0.0];Nominal
+IN_INTERNET_ALUNOS;Acesso à Internet - Para uso dos alunos;[0.0, 1.0];Nominal
+IN_INTERNET_ADMINISTRATIVO;Acesso à Internet - Para uso administrativo;[1.0, 0.0];Nominal
+IN_INTERNET_APRENDIZAGEM;Acesso à Internet - Para uso nos processos de ensino e aprendizagem;[0.0, 1.0];Nominal
+IN_INTERNET_COMUNIDADE;Acesso à Internet - Para uso da comunidade;[0.0, 1.0];Nominal
+IN_ACESSO_INTERNET_COMPUTADOR;Equipamentos que os alunos usam para acessar a internet da escola - Computadores de mesa, portáteis e tablets da escola (no laboratório de informática, biblioteca, sala de aula etc.);[0.0, 9.0];Nominal
+IN_ACES_INTERNET_DISP_PESSOAIS;Equipamentos que os alunos usam para acessar a internet da escola - Dispositivos pessoais (computadores portáteis, celulares, tablets etc.);[0.0, 9.0];Nominal
+TP_REDE_LOCAL;Rede local de interligação de computadores;[1.0, 0.0];Nominal
+IN_BANDA_LARGA;Internet Banda Larga;[0.0, 1.0];Nominal
+IN_PROF_ADMINISTRATIVOS;Profissionais que atuam na escola - Auxiliares de secretaria ou auxiliares administrativos, atendentes;[0.0, 1.0];Nominal
+QT_PROF_ADMINISTRATIVOS;Quantidade de profissionais que atuam na escola - Auxiliares de secretaria ou auxiliares administrativos, atendentes;[0.0, 88888.0];Discreta
+IN_PROF_SERVICOS_GERAIS;Profissionais que atuam na escola - Auxiliar de serviços gerais, porteiro(a), zelador(a), faxineiro(a), jardineiro(a);[1.0, 0.0];Nominal
+QT_PROF_SERVICOS_GERAIS;Total de profissionais que atuam na escola - Auxiliar de serviços gerais, porteiro(a), zelador(a), faxineiro(a), jardineiro(a);[0.0, 88888.0];Discreta
+IN_PROF_BIBLIOTECARIO;Profissionais que atuam na escola - Bibliotecário(a), auxiliar de biblioteca ou monitor(a) da sala de leitura;[0.0, 1.0];Nominal
+QT_PROF_BIBLIOTECARIO;Quantidade de profissionais que atuam na escola - Bibliotecário(a), auxiliar de biblioteca ou monitor(a) da sala de leitura;[0.0, 88888.0];Discreta
+IN_PROF_SAUDE;Profissionais que atuam na escola - Bombeiro(a) brigadista, profissionais de assistência à saúde (urgência e emergência), Enfermeiro(a), Técnico(a) de enfermagem e socorrista;[0.0, 1.0];Nominal
+QT_PROF_SAUDE;Quantidade de profissionais que atuam na escola - Bombeiro(a) brigadista, profissionais de assistência à saúde (urgência e emergência), Enfermeiro(a), Técnico(a) de enfermagem e socorrista;[0.0, 88888.0];Discreta
+IN_PROF_COORDENADOR;Profissionais que atuam na escola - Coordenador(a) de turno/disciplina;[0.0, 1.0];Nominal
+QT_PROF_COORDENADOR;Quantidade de profissionais que atuam na escola - Coordenador(a) de turno/disciplina;[0.0, 88888.0];Discreta
+IN_PROF_FONAUDIOLOGO;Profissionais que atuam na escola - Fonoaudiólogo(a);[0.0, 1.0];Nominal
+QT_PROF_FONAUDIOLOGO;Quantidade de profissionais que atuam na escola - Fonoaudiólogo(a);[0.0, 88888.0];Discreta
+IN_PROF_NUTRICIONISTA;Profissionais que atuam na escola - Nutricionista;[0.0, 1.0];Nominal
+QT_PROF_NUTRICIONISTA;Quantidade de profissionais que atuam na escola - Nutricionista;[0.0, 4.0];Discreta
+IN_PROF_PSICOLOGO;Profissionais que atuam na escola - Psicólogo(a) Escolar;[0.0, 1.0];Nominal
+QT_PROF_PSICOLOGO;Quantidade de profissionais que atuam na escola - Psicólogo(a) Escolar;[0.0, 88888.0];Discreta
+IN_PROF_ALIMENTACAO;Profissionais que atuam na escola - Profissionais de preparação e segurança alimentar, cozinheiro(a), merendeiro(a) e auxiliar de cozinha;[1.0, 0.0];Nominal
+QT_PROF_ALIMENTACAO;Quantidade de profissionais que atuam na escola -  Profissionais de preparação e segurança alimentar, cozinheiro(a), merendeiro(a) e auxiliar de cozinha;[0.0, 88888.0];Discreta
+IN_PROF_PEDAGOGIA;Profissionais que atuam na escola -  Profissionais de apoio e supervisão pedagógica: pedagogo(a), coordenador(a) pedagógico(a), orientador(a) educacional, supervisor(a) escolar e coordenador(a) de área de ensino;[1.0, 0.0];Nominal
+QT_PROF_PEDAGOGIA;Quantidade de profissionais que atuam na escola -  Profissionais de apoio e supervisão pedagógica: pedagogo(a), coordenador(a) pedagógico(a), orientador(a) educacional, supervisor(a) escolar e coordenador(a) de área de ensino;[0.0, 88888.0];Discreta
+IN_PROF_SECRETARIO;Profissionais que atuam na escola - Secretário(a) escolar;[0.0, 1.0];Nominal
+QT_PROF_SECRETARIO;Quantidade de profissionais que atuam na escola - Secretário(a) escolar;[0.0, 88888.0];Discreta
+IN_PROF_SEGURANCA;Profissionais que atuam na escola - Segurança, guarda ou segurança patrimonial;[0.0, 1.0];Nominal
+QT_PROF_SEGURANCA;Quantidade de profissionais que atuam na escola - Segurança, guarda ou segurança patrimonial;[0.0, 88888.0];Discreta
+IN_PROF_MONITORES;Profissionais que atuam na escola - Técnicos(as), monitores(as), supervisores(as) ou auxiliares de laboratório(s), de apoio a tecnologias educacionais ou em multimeios/multimídias eletrônico/digitais;[0.0, 1.0];Nominal
+QT_PROF_MONITORES;Quantidade de profissionais que atuam na escola - Técnicos(as), monitores(as), supervisores(as) ou auxiliares de laboratório(s), de apoio a tecnologias educacionais ou em multimeios/multimídias eletrônico/digitais;[0.0, 88888.0];Discreta
+IN_PROF_GESTAO;Profissionais que atuam na escola - Vice-diretor(a) ou diretor(a) adjunto(a), profissionais responsáveis pela gestão administrativa e/ou financeira;[0.0, 1.0];Nominal
+QT_PROF_GESTAO;Quantidade de profissionais que atuam na escola - Vice-diretor(a) ou diretor(a) adjunto(a), profissionais responsáveis pela gestão administrativa e/ou financeira;[0.0, 88888.0];Discreta
+IN_PROF_ASSIST_SOCIAL;Profissionais que atuam na escola - Orientador(a) comunitário(a) ou assistente social;[0.0, 1.0];Nominal
+QT_PROF_ASSIST_SOCIAL;Quantidade de profissionais que atuam na escola - Orientador(a) comunitário(a) ou assistente social;[0.0, 7.0];Discreta
+IN_PROF_TRAD_LIBRAS;Profissionais que atuam na escola - Tradutor e Intérprete de Libras para atendimento em outros ambientes da escola que não seja sala de aula;[0.0, 1.0];Nominal
+QT_PROF_TRAD_LIBRAS;Quantidade de profissionais que atuam na escola - Tradutor e Intérprete de Libras para atendimento em outros ambientes da escola que não seja sala de aula;[0.0, 88888.0];Discreta
+IN_PROF_AGRICOLA;Profissionais que atuam na escola - Agrônomos(as), horticultores(as), técnicos ou monitores(as) responsáveis pela gestão da área de horta, plantio e/ou produção agrícola;[0.0, 1.0];Nominal
+QT_PROF_AGRICOLA;Quantidade de profissionais que atuam na escola - Agrônomos(as), horticultores(as), técnicos ou monitores(as) responsáveis pela gestão da área de horta, plantio e/ou produção agrícola;[0.0, 88888.0];Discreta
+IN_PROF_REVISOR_BRAILLE;Profissionais que atuam na escola - Revisor de texto Braille, assistente vidente (assistente de revisão do texto em Braille);[0.0, 1.0];Nominal
+QT_PROF_REVISOR_BRAILLE;Quantidade de profissionais que atuam na escola - Revisor de texto Braille, assistente vidente (assistente de revisão do texto em Braille);[0.0, 2.0];Discreta
+IN_ALIMENTACAO;Alimentação escolar para os alunos - PNAE/FNDE;[1.0, 0.0];Nominal
+IN_MATERIAL_PED_MULTIMIDIA;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Acervo multimídia;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_INFANTIL;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Brinquedos para Educação Infantil;[1.0, 0.0];Nominal
+IN_MATERIAL_PED_CIENTIFICO;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Conjunto de materiais científicos;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_DIFUSAO;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Equipamento para amplificação e difusão de som/áudio;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_MUSICAL;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Instrumentos musicais para conjunto, banda/fanfarra e/ou aulas de música;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_JOGOS;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Jogos Educativos;[1.0, 0.0];Nominal
+IN_MATERIAL_PED_ARTISTICAS;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Materiais para atividades culturais e artísticas;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_PROFISSIONAL;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Materiais para Educação Profissional;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_DESPORTIVA;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Materiais para prática desportiva e recreação;[1.0, 0.0];Nominal
+IN_MATERIAL_PED_INDIGENA;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Indígena;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_ETNICO;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Materiais pedagógicos para a educação das relações étnico-raciais;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_CAMPO;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Materiais pedagógicos para a educação do campo;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_BIL_SURDOS;Instrumentos, materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino aprendizagem - Materiais pedagógicos para a educação bilíngue de surdos;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_AGRICOLA;Instrumentos, materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino aprendizagem - Equipamentos e instrumentos para atividades em área de horta, plantio e/ou produção agrícola;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_QUILOMBOLA;Instrumentos, materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino aprendizagem - Materiais pedagógicos para a educação escolar quilombola;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_EDU_ESP;Instrumentos, materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino aprendizagem - Materiais pedagógicos para a educação especial;[0.0, 1.0];Nominal
+IN_MATERIAL_PED_NENHUM;Instrumentos e materiais socioculturais e/ou pedagógicos em uso na escola para o desenvolvimento de atividades de ensino e aprendizagem - Nenhum;[0.0, 1.0];Nominal
+IN_EDUCACAO_INDIGENA;Escola Indígena;[0.0, 1.0];Nominal
+TP_INDIGENA_LINGUA;Escola Indígena - Língua em que o ensino é ministrado (apenas para escola indígena);[2.0, 3.0];Nominal
+IN_EXAME_SELECAO;A escola faz exame de seleção para ingresso de seus alunos (avaliação por prova e/ou análise curricular);[0.0, 9.0];Nominal
+IN_RESERVA_PPI;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Autodeclarado preto, pardo ou indígena (PPI);[0.0, 1.0];Nominal
+IN_RESERVA_RENDA;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Condição de Renda;[0.0, 1.0];Nominal
+IN_RESERVA_PUBLICA;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Oriundo de escola pública;[0.0, 1.0];Nominal
+IN_RESERVA_PCD;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Pessoa com deficiência (PCD);[0.0, 1.0];Nominal
+IN_RESERVA_OUTROS;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Outros grupos;[1.0, 0.0];Nominal
+IN_RESERVA_NENHUMA;Reserva de vagas por sistema de cotas para grupos específicos de alunos - Sem reservas de vagas para sistema de cotas (ampla concorrência);[0.0, 1.0];Nominal
+IN_REDES_SOCIAIS;A escola possui site ou blog ou página em redes sociais para comunicação institucional;[1.0, 9.0];Nominal
+IN_ESPACO_ATIVIDADE;A escola compartilha espaços para atividades de integração escola-comunidade;[0.0, 9.0];Nominal
+IN_ESPACO_EQUIPAMENTO;A escola usa espaços e equipamentos do entorno escolar para atividades regulares com os alunos;[0.0, 9.0];Nominal
+IN_ORGAO_ASS_PAIS;Órgãos colegiados em funcionamento na escola - Associação de Pais;[0.0, 1.0];Nominal
+IN_ORGAO_ASS_PAIS_MESTRES;Órgãos colegiados em funcionamento na escola - Associação de Pais e Mestres;[0.0, 1.0];Nominal
+IN_ORGAO_CONSELHO_ESCOLAR;Órgãos colegiados em funcionamento na escola - Conselho Escolar;[0.0, 1.0];Nominal
+IN_ORGAO_GREMIO_ESTUDANTIL;Órgãos colegiados em funcionamento na escola - Grêmio Estudantil;[0.0, 1.0];Nominal
+IN_ORGAO_OUTROS;Órgãos colegiados em funcionamento na escola - Outros;[0.0, 1.0];Nominal
+IN_ORGAO_NENHUM;Órgãos colegiados em funcionamento na escola - Não há órgãos colegiados em funcionamento;[1.0, 0.0];Nominal
+TP_PROPOSTA_PEDAGOGICA;O projeto político pedagógico ou a proposta pedagógica da escola (conforme art. 12 da LDB) foi atualizado nos últimos 12 meses até a data de referência;[0.0, 2.0];Nominal
+IN_EDUC_AMBIENTAL;A escola desenvolve ações na área de educação ambiental?;[1.0, 0.0];Nominal
+IN_EDUC_AMB_CONTEUDO;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Como conteúdo dos componentes/campos de experiências presentes no currículo;[0.0, 1.0];Nominal
+IN_EDUC_AMB_CURRICULAR;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Como um componente curricular especial, específico, flexível ou eletivo;[0.0, 1.0];Nominal
+IN_EDUC_AMB_EIXO;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Como um eixo estruturante do currículo;[0.0, 1.0];Nominal
+IN_EDUC_AMB_EVENTOS;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Em eventos;[1.0, 0.0];Nominal
+IN_EDUC_AMB_PROJETOS;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Em projetos transversais ou interdisciplinares;[0.0, 1.0];Nominal
+IN_EDUC_AMB_NENHUMA;Informe de qual(quais) forma(s) a educação ambiental é desenvolvida na escola: Nenhuma das opções listadas;[0.0, 1.0];Nominal
+TP_AEE;Atendimento Educacional Especializado (AEE);[0.0, 2.0];Nominal
+TP_ATIVIDADE_COMPLEMENTAR;Atividade Complementar;[0.0, 2.0];Nominal
+IN_MEDIACAO_PRESENCIAL;Mediação didático-pedagógica oferecida pela escola - Presencial;[1.0, 0.0];Nominal
+IN_MEDIACAO_SEMIPRESENCIAL;Mediação didático-pedagógica oferecida pela escola - Semipresencial;[0.0, 1.0];Nominal
+IN_MEDIACAO_EAD;Mediação didático-pedagógica oferecida pela escola - Educação a Distância - EAD;[0.0, 1.0];Nominal
+IN_REGULAR;Modo, maneira ou metodologia de ensino correspondente às turmas com etapas de escolarização consecutivas, Creche ao Ensino Médio;[1.0, 0.0];Nominal
+IN_DIURNO;Turno - Diurno - Maior parte das atividades da turma são realizadas no período entre 6h e 17:59h;[1.0, 0.0];Nominal
+IN_NOTURNO;Turno - Noturno - Maior parte das atividades da turma são realizadas entre 18h e 5:59h;[0.0, 1.0];Nominal
+IN_EAD;Turno não aplicável para turmas semipresenciais ou de Educação a Distância (EAD);[0.0, 1.0];Nominal
+IN_ESCOLARIZACAO;Escola possui uma ou mais matrículas de escolarização em alguma das seguintes etapas de ensino: Creche, Pré-Escola, Ensino Fundamental, Ensino Médio, Educação de Jovens e Adultos (EJA), Curso Técnico Concomitante, Curso Técnico Subsequente, Curso FIC Concomitante;[1.0, 0.0];Nominal
+IN_INF;Etapa de Ensino - Educação Infantil (Possui uma ou mais matrículas);[1.0, 0.0];Nominal
+IN_INF_CRE;Etapa de Ensino - Educação Infantil - Creche (Possui uma ou mais matrículas);[1.0, 0.0];Nominal
+IN_INF_PRE;Etapa de Ensino - Educação Infantil - Pré-Escola (Possui uma ou mais matrículas);[1.0, 0.0];Nominal
+IN_FUND;Etapa de Ensino - Ensino Fundamental (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_FUND_AI;Etapa de Ensino - Ensino Fundamental - Anos Iniciais (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_FUND_AF;Etapa de Ensino - Ensino Fundamental - Anos Finais (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_MED;Etapa de Ensino - Ensino Médio (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_PROF;"Educação Profissional - Modo profissionalizante de ensino correspondente às turmas de cursos de formação inicial e continuada ou de qualificação profissional (Cursos FIC) articulados à EJA ou concomitantes; ou de cursos técnicos de nível médio nas formas articulada (integrada ou concomitante) ou subsequente ao ensino médio e de normal/magistério (Possui uma ou mais matrículas)";[0.0, 1.0];Nominal
+IN_PROF_TEC;Educação Profissional Técnica - Modo profissionalizante de ensino correspondente às turmas de cursos técnicos de nível médio nas formas articuladas (integrada ou concomitante), ou subsequente ao ensino médio e de normal/magistério (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_EJA;Educação de Jovens e Adultos (EJA) - Modo, maneira ou metodologia de ensino correspondente às turmas destinadas a pessoas que não cursaram o ensino fundamental e/ou médio em idade própria (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_EJA_FUND;Educação de Jovens e Adultos (EJA) - Ensino Fundamental  (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_EJA_MED;Educação de Jovens e Adultos (EJA) - Ensino Médio (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_ESP;Educação Especial - Inclui a Educação Especial Inclusiva (em Classes Comuns) e a Educação Especial Exclusiva (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_ESP_CC;Educação Especial Inclusiva (em Classes Comuns) - Escola possui um ou mais alunos com deficiência, transtorno global do desenvolvimento ou altas habilidades/superdotação estudando em classes comuns do Ensino Regular e/ou Educação de Jovens e Adultos (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+IN_ESP_CE;Educação Especial Exclusiva - Escola exclusivamente especializada e/ou que possui classe especial exclusiva para o atendimento de alunos com deficiência, transtorno global do desenvolvimento ou altas habilidades/superdotação (Possui uma ou mais matrículas);[0.0, 1.0];Nominal
+QT_MAT_BAS;Número de Matrículas da Educação Básica;[3.0, 4891.0];Discreta
+QT_MAT_INF;Número de Matrículas da Educação Infantil;[0.0, 762.0];Discreta
+QT_MAT_INF_CRE;Número de Matrículas da Educação Infantil - Creche;[0.0, 417.0];Discreta
+QT_MAT_INF_PRE;Número de Matrículas da Educação Infantil - Pré-Escola;[0.0, 409.0];Discreta
+QT_MAT_FUND;Número de Matrículas do Ensino Fundamental;[0.0, 1791.0];Discreta
+QT_MAT_FUND_AI;Número de Matrículas do Ensino Fundamental - Anos Iniciais;[0.0, 1158.0];Discreta
+QT_MAT_FUND_AI_1;Número de Matrículas do Ensino Fundamental - Anos Iniciais - 1º Ano;[0.0, 236.0];Discreta
+QT_MAT_FUND_AI_2;Número de Matrículas do Ensino Fundamental - Anos Iniciais - 2º Ano;[0.0, 228.0];Discreta
+QT_MAT_FUND_AI_3;Número de Matrículas do Ensino Fundamental - Anos Iniciais - 3º Ano;[0.0, 253.0];Discreta
+QT_MAT_FUND_AI_4;Número de Matrículas do Ensino Fundamental - Anos Iniciais - 4º Ano;[0.0, 340.0];Discreta
+QT_MAT_FUND_AI_5;Número de Matrículas do Ensino Fundamental - Anos Iniciais - 5º Ano;[0.0, 300.0];Discreta
+QT_MAT_FUND_AF;Número de Matrículas do Ensino Fundamental - Anos Finais;[0.0, 1659.0];Discreta
+QT_MAT_FUND_AF_6;Número de Matrículas do Ensino Fundamental - Anos Finais - 6º Ano;[0.0, 466.0];Discreta
+QT_MAT_FUND_AF_7;Número de Matrículas do Ensino Fundamental - Anos Finais - 7º Ano;[0.0, 426.0];Discreta
+QT_MAT_FUND_AF_8;Número de Matrículas do Ensino Fundamental - Anos Finais - 8º Ano;[0.0, 416.0];Discreta
+QT_MAT_FUND_AF_9;Número de Matrículas do Ensino Fundamental - Anos Finais - 9º Ano;[0.0, 741.0];Discreta
+QT_MAT_MED;Número de Matrículas do Ensino Médio;[0.0, 2217.0];Discreta
+QT_MAT_MED_PROP;Número de Matrículas do Ensino Médio - Propedêutico;[0.0, 2217.0];Discreta
+QT_MAT_MED_PROP_1;Número de Matrículas do Ensino Médio - Propedêutico - 1º ano/1ª Série;[0.0, 752.0];Discreta
+QT_MAT_MED_PROP_2;Número de Matrículas do Ensino Médio - Propedêutico - 2º ano/2ª Série;[0.0, 744.0];Discreta
+QT_MAT_MED_PROP_3;Número de Matrículas do Ensino Médio - Propedêutico - 3º ano/3ª Série;[0.0, 746.0];Discreta
+QT_MAT_MED_CT;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional;[0.0, 1325.0];Discreta
+QT_MAT_MED_CT_1;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional - 1º ano/1ª Série;[0.0, 503.0];Discreta
+QT_MAT_MED_CT_2;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional - 2º ano/2ª Série;[0.0, 430.0];Discreta
+QT_MAT_MED_CT_3;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional - 3º ano/3ª Série;[0.0, 392.0];Discreta
+QT_MAT_MED_CT_4;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional - 4º ano/4ª Série;[0.0, 7.0];Discreta
+QT_MAT_MED_CT_NS;Número de Matrículas do Ensino Médio - Curso Técnico Integrado à Educação Profissional - Não Seriado;[0.0, 429.0];Discreta
+QT_MAT_MED_NM;Número de Matrículas do Ensino Médio -  Modalidade Normal/Magistério;[0.0, 180.0];Discreta
+QT_MAT_MED_NM_2;Número de Matrículas do Ensino Médio -  Modalidade Normal/Magistério - 2º ano/2ª Série;[0.0, 89.0];Discreta
+QT_MAT_MED_NM_3;Número de Matrículas do Ensino Médio -  Modalidade Normal/Magistério - 3º ano/3ª Série;[0.0, 49.0];Discreta
+QT_MAT_MED_NM_4;Número de Matrículas do Ensino Médio -  Modalidade Normal/Magistério - 4º ano/4ª Série;[0.0, 42.0];Discreta
+QT_MAT_PROF;Número de Matrículas da Educação Profissional;[0.0, 2560.0];Discreta
+QT_MAT_PROF_TEC;Coluna QT_MAT_PROF_TEC;[0.0, 2560.0];Discreta
+QT_MAT_PROF_TEC_CONC;Número de Matrículas da Educação Profissional Técnica - Curso Técnico Concomitante;[0.0, 1402.0];Discreta
+QT_MAT_PROF_TEC_SUBS;Número de Matrículas da Educação Profissional Técnica - Curso Técnico Subsequente;[0.0, 2560.0];Discreta
+QT_MAT_PROF_FIC_CONC;Número de Matrículas da Educação Profissional - Curso FIC Concomitante;[0.0, 10.0];Discreta
+QT_MAT_EJA;Número de Matrículas da Educação de Jovens e Adultos (EJA);[0.0, 4891.0];Discreta
+QT_MAT_EJA_FUND;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Fundamental;[0.0, 2925.0];Discreta
+QT_MAT_EJA_FUND_AI;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Fundamental - Anos Iniciais;[0.0, 1643.0];Discreta
+QT_MAT_EJA_FUND_AF;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Fundamental - Anos Finais;[0.0, 1468.0];Discreta
+QT_MAT_EJA_FUND_FIC;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Fundamental - Curso FIC Integrado na Modalidade EJA de Nível Fundamental;[0.0, 319.0];Discreta
+QT_MAT_EJA_MED;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Médio;[0.0, 4361.0];Discreta
+QT_MAT_EJA_MED_NPROF;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Médio - Sem componente profissionalizante;[0.0, 4361.0];Discreta
+QT_MAT_EJA_MED_FIC;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Médio - Curso FIC Integrado na Modalidade EJA de Nível Médio;[0.0, 141.0];Discreta
+QT_MAT_EJA_MED_TEC;Número de Matrículas da Educação de Jovens e Adultos (EJA) - Ensino Médio - Curso Técnico Integrado na Modalidade EJA de Nível Médio;[0.0, 386.0];Discreta
+QT_MAT_ESP;Número de Matrículas da Educação Especial;[0.0, 168.0];Discreta
+QT_MAT_ESP_CC;Número de Matrículas da Educação Especial Inclusiva;[0.0, 168.0];Discreta
+QT_MAT_ESP_CE;Número de Matrículas da Educação Especial Exclusiva;[0.0, 163.0];Discreta
+QT_MAT_BAS_FEM;Número de Matrículas da Educação Básica - Feminino;[0.0, 2695.0];Discreta
+QT_MAT_BAS_MASC;Número de Matrículas da Educação Básica - Masculino;[0.0, 2196.0];Discreta
+QT_MAT_BAS_ND;Número de Matrículas da Educação Básica - Cor/Raça Não Declarada;[0.0, 1673.0];Discreta
+QT_MAT_BAS_BRANCA;Número de Matrículas da Educação Básica - Cor/Raça Branca;[0.0, 953.0];Discreta
+QT_MAT_BAS_PRETA;Número de Matrículas da Educação Básica - Cor/Raça Preta;[0.0, 185.0];Discreta
+QT_MAT_BAS_PARDA;Número de Matrículas da Educação Básica - Cor/Raça Parda;[0.0, 3751.0];Discreta
+QT_MAT_BAS_AMARELA;Número de Matrículas da Educação Básica - Cor/Raça Amarela;[0.0, 134.0];Discreta
+QT_MAT_BAS_INDIGENA;Número de Matrículas da Educação Básica - Cor/Raça Indígena;[0.0, 803.0];Discreta
+QT_MAT_BAS_0_3;Número de Matrículas da Educação Básica - Até 3 anos de idade;[0.0, 393.0];Discreta
+QT_MAT_BAS_4_5;Número de Matrículas da Educação Básica - Entre 4 e 5 anos de idade;[0.0, 388.0];Discreta
+QT_MAT_BAS_6_10;Número de Matrículas da Educação Básica - Entre 6 e 10 anos de idade;[0.0, 1113.0];Discreta
+QT_MAT_BAS_11_14;Número de Matrículas da Educação Básica - Entre 11 e 14 anos de idade;[0.0, 1509.0];Discreta
+QT_MAT_BAS_15_17;Número de Matrículas da Educação Básica - Entre 15 e 17 anos de idade;[0.0, 2029.0];Discreta
+QT_MAT_BAS_18_MAIS;Número de Matrículas da Educação Básica - Com 18 ou mais anos de idade;[0.0, 4826.0];Discreta
+QT_MAT_BAS_D;Número de Matrículas da Educação Básica - Turno Diurno;[0.0, 2494.0];Discreta
+QT_MAT_BAS_N;Número de Matrículas da Educação Básica - Turno Noturno;[0.0, 2572.0];Discreta
+QT_MAT_BAS_EAD;Número de Matrículas da Educação Básica - Turno não aplicável  para turmas semipresenciais ou de Educação a Distância (EAD);[0.0, 4891.0];Discreta
+QT_MAT_INF_INT;Número de Matrículas da Educação Infantil - Tempo Integral;[0.0, 506.0];Discreta
+QT_MAT_INF_CRE_INT;Número de Matrículas da Educação Infantil - Creche - Tempo Integral;[0.0, 325.0];Discreta
+QT_MAT_INF_PRE_INT;Número de Matrículas da Educação Infantil - Pré-Escola - Tempo Integral;[0.0, 267.0];Discreta
+QT_MAT_FUND_INT;Número de Matrículas do Ensino Fundamental - Tempo Integral;[0.0, 1252.0];Discreta
+QT_MAT_FUND_AI_INT;Número de Matrículas do Ensino Fundamental - Anos Iniciais - Tempo Integral;[0.0, 789.0];Discreta
+QT_MAT_FUND_AF_INT;Número de Matrículas do Ensino Fundamental - Anos Finais - Tempo Integral;[0.0, 1252.0];Discreta
+QT_MAT_MED_INT;Número de Matrículas do Ensino Médio - Tempo Integral;[0.0, 1154.0];Discreta
+QT_MAT_ZR_URB;Número de Matrículas da Educação Básica - Localização/Zona de residência do Aluno - Urbana;[0.0, 4413.0];Discreta
+QT_MAT_ZR_RUR;Número de Matrículas da Educação Básica - Localização/Zona de residência do Aluno - Rural;[0.0, 2101.0];Discreta
+QT_MAT_ZR_NA;Número de Matrículas da Educação Básica - Localização/Zona de residência do Aluno - Não aplicável para alunos residentes no exterior;[0.0, 1.0];Discreta
+QT_TRANSP_PUBLICO;Número de Matrículas da Educação Básica de alunos que utilizam transporte escolar público;[0.0, 1275.0];Discreta
+QT_TRANSP_RESP_EST;Número de Matrículas da Educação Básica segundo o poder público responsável pelo transporte escolar - Estadual;[0.0, 1145.0];Discreta
+QT_TRANSP_RESP_MUN;Número de Matrículas da Educação Básica segundo o poder público responsável pelo transporte escolar - Municipal;[0.0, 1275.0];Discreta
+QT_DOC_BAS;Número de Docentes da Educação Básica;[1.0, 215.0];Discreta
+QT_DOC_INF;Número de Docentes da Educação Infantil;[0.0, 55.0];Discreta
+QT_DOC_INF_CRE;Número de Docentes da Educação Infantil - Creche;[0.0, 39.0];Discreta
+QT_DOC_INF_PRE;Número de Docentes da Educação Infantil - Pré-Escola;[0.0, 35.0];Discreta
+QT_DOC_FUND;Número de Docentes do Ensino Fundamental;[0.0, 86.0];Discreta
+QT_DOC_FUND_AI;Número de Docentes do Ensino Fundamental - Anos Iniciais;[0.0, 48.0];Discreta
+QT_DOC_FUND_AF;Número de Docentes do Ensino Fundamental - Anos Finais;[0.0, 66.0];Discreta
+QT_DOC_MED;Número de Docentes do Ensino Médio;[0.0, 174.0];Discreta
+QT_DOC_PROF;Número de Docentes da Educação Profissional;[0.0, 215.0];Discreta
+QT_DOC_PROF_TEC;Número de Docentes da Educação Profissional Técnica;[0.0, 215.0];Discreta
+QT_DOC_EJA;Número de Docentes da Educação de Jovens e Adultos (EJA);[0.0, 172.0];Discreta
+QT_DOC_EJA_FUND;Número de Docentes da Educação de Jovens e Adultos (EJA) - Ensino Fundamental;[0.0, 172.0];Discreta
+QT_DOC_EJA_MED;Número de Docentes da Educação de Jovens e Adultos (EJA) - Ensino Médio;[0.0, 52.0];Discreta
+QT_DOC_ESP;Número de Docentes da Educação Especial;[0.0, 144.0];Discreta
+QT_DOC_ESP_CC;Número de Docentes da Educação Especial Inclusiva;[0.0, 144.0];Discreta
+QT_DOC_ESP_CE;Número de Docentes da Educação Especial Exclusiva;[0.0, 25.0];Discreta
+QT_TUR_BAS;Número de Turmas de Educação Básica;[1.0, 189.0];Discreta
+QT_TUR_INF;Número de Turmas de Educação Infantil;[0.0, 42.0];Discreta
+QT_TUR_INF_CRE;Número de Turmas de Educação Infantil - Creche;[0.0, 26.0];Discreta
+QT_TUR_INF_PRE;Número de Turmas de Educação Infantil - Pré-Escola;[0.0, 25.0];Discreta
+QT_TUR_FUND;Número de Turmas de Ensino Fundamental;[0.0, 58.0];Discreta
+QT_TUR_FUND_AI;Número de Turmas de Ensino Fundamental - Anos Iniciais;[0.0, 56.0];Discreta
+QT_TUR_FUND_AF;Número de Turmas de Ensino Fundamental - Anos Finais;[0.0, 48.0];Discreta
+QT_TUR_MED;Número de Turmas de Ensino Médio;[0.0, 61.0];Discreta
+QT_TUR_PROF;Número de Turmas de Educação Profissional;[0.0, 78.0];Discreta
+QT_TUR_PROF_TEC;Número de Turmas de Educação Profissional Técnica;[0.0, 78.0];Discreta
+QT_TUR_EJA;Número de Turmas de Educação de Jovens e Adultos (EJA);[0.0, 189.0];Discreta
+QT_TUR_EJA_FUND;Número de Turmas de Educação de Jovens e Adultos (EJA) - Ensino Fundamental;[0.0, 189.0];Discreta
+QT_TUR_EJA_MED;Número de Turmas de Educação de Jovens e Adultos (EJA) - Ensino Médio;[0.0, 46.0];Discreta
+QT_TUR_ESP;Número de Turmas de Educação Especial;[0.0, 70.0];Discreta
+QT_TUR_ESP_CC;Número de Turmas de Educação Especial Inclusiva;[0.0, 70.0];Discreta
+QT_TUR_ESP_CE;Número de Turmas de Educação Especial Exclusiva;[0.0, 15.0];Discreta
+QT_TUR_BAS_D;Número de Turmas da Educação Básica - Turno Diurno;[0.0, 132.0];Discreta
+QT_TUR_BAS_N;Número de Turmas da Educação Básica - Turno Noturno;[0.0, 164.0];Discreta
+QT_TUR_BAS_EAD;Número de Turmas da Educação Básica - Turno não aplicável  para turmas semipresenciais ou de Educação a Distância (EAD);[0.0, 58.0];Discreta
+QT_TUR_INF_INT;Número de Turmas da Educação Infantil - Tempo Integral;[0.0, 26.0];Discreta
+QT_TUR_INF_CRE_INT;Número de Turmas da Educação Infantil - Creche - Tempo Integral;[0.0, 18.0];Discreta
+QT_TUR_INF_PRE_INT;Número de Turmas da Educação Infantil - Pré-Escola - Tempo Integral;[0.0, 13.0];Discreta
+QT_TUR_FUND_INT;Número de Turmas do Ensino Fundamental - Tempo Integral;[0.0, 30.0];Discreta
+QT_TUR_FUND_AI_INT;Número de Turmas do Ensino Fundamental - Anos Iniciais - Tempo Integral;[0.0, 25.0];Discreta
+QT_TUR_FUND_AF_INT;Número de Turmas do Ensino Fundamental - Anos Finais - Tempo Integral;[0.0, 30.0];Discreta
+QT_TUR_MED_INT;Número de Turmas do Ensino Médio - Tempo Integral;[0.0, 31.0];Discreta
+IDEB_AI_2023;IDEB observado nos Anos Iniciais (2023);[3.7, 10.0];Contínua
+IDEB_AI_2025;IDEB observado nos Anos Iniciais (2025);[4.0, 10.0];Contínua
+IDEB_AF_2023;IDEB observado nos Anos Finais (2023);[3.3, 9.3];Contínua
+IDEB_AF_2025;IDEB observado nos Anos Finais (2025);[2.6, 9.5];Contínua
+IDEB_EM_2023;IDEB observado no Ensino Médio (2023);[2.7, 7.5];Contínua
+IDEB_EM_2025;IDEB observado no Ensino Médio (2025);[3.2, 7.5];Contínua
+IDEB_AI;IDEB consolidado Anos Iniciais (2025 com fallback 2023);[3.9, 10.0];Contínua
+IDEB_AF;IDEB consolidado Anos Finais (2025 com fallback 2023);[2.6, 9.5];Contínua
+IDEB_EM;IDEB consolidado Ensino Médio (2025 com fallback 2023);[3.2, 7.5];Contínua
+IDEB_GERAL;Média do IDEB observado nas etapas disponíveis da escola;[3.3, 10.0];Contínua
+TEM_IDEB;Indicador de escola com IDEB válido (1=Sim, 0=Não);[0, 1];Nominal

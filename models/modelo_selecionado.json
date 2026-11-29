@@ -1,0 +1,14 @@
+{
+  "modelo_principal": "K-Prototypes (k=4)",
+  "arquivo_modelo": "kprototypes_escolas_2024.joblib",
+  "mapa_ordem_infra": {
+    "3": 0,
+    "2": 1,
+    "1": 2,
+    "0": 3
+  },
+  "melhor_hdbscan": "HDBSCAN (mcs=80)",
+  "n_clusters": 4,
+  "silhouette": 0.0799,
+  "kruskal_H_ideb": 515.77
+}

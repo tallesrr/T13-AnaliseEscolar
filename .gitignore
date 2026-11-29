@@ -185,3 +185,8 @@ cython_debug/
 
 # ruff
 .ruff_cache/
+
+
+# Dados externos (arquivos grandes baixados)
+data/external/*
+!data/external/.gitkeep
