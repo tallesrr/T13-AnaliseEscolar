@@ -156,6 +156,7 @@ Caso deseje reexecutar o [`00-dicionario-dados.ipynb`](notebooks/00-dicionario-d
 ### 3. Comandos úteis
 
 ```bash
+uv run invoke app     # Abre a apresentação interativa no Streamlit (src/deployment/app.py)
 uv run invoke lab     # Abre o JupyterLab para executar/explorar os notebooks (00 a 07)
 uv run invoke docs    # Sobe a documentação local em MkDocs
 uv run invoke lint    # Verifica qualidade de código com ruff
