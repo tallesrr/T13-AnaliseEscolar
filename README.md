@@ -15,6 +15,14 @@ Este projeto investiga a relação entre **condições estruturais das escolas**
 
 ---
 
+## Graphical Abstract
+
+![Graphical Abstract — Análise Escolar Ceará 2024 + IDEB](docs/imagens/graphical-abstract.png)
+
+*Síntese visual no formato [Graphical Abstract (Elsevier)](https://www.elsevier.com/researcher/author/tools-and-resources/graphical-abstract): integração Censo Escolar 2024 + IDEB sem vazamento de dados, clusterização estrutural e identificação de outliers positivos.*
+
+---
+
 ## Fluxo da Solução (Pipeline CRISP-DM)
 
 ```mermaid
